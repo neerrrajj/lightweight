@@ -39,11 +39,10 @@ export const metadata: Metadata = {
     url: "https://lightweight.work",
     siteName: "lightweight",
     title: "lightweight",
-    description:
-      "we build data-driven systems that run companies",
+    description: "we build data-driven systems that run companies",
     images: [
       {
-        url: "/og-image.png",
+        url: "/og-image.png?v=2",
         width: 1050,
         height: 600,
         alt: "lightweight - data-driven systems",
@@ -53,9 +52,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "lightweight",
-    description:
-      "we build data-driven systems that run companies",
-    images: ["/og-image.png"],
+    description: "we build data-driven systems that run companies",
+    images: ["/og-image.png?v=2"],
     creator: "@lightweight",
   },
   robots: {
