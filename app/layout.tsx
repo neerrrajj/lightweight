@@ -38,9 +38,9 @@ export const metadata: Metadata = {
     // TODO: Replace with your actual domain
     url: "https://lightweight.work",
     siteName: "lightweight",
-    title: "lightweight - we build data-driven systems that run companies",
+    title: "lightweight",
     description:
-      "lightweight builds data-driven systems that help companies operate more efficiently.",
+      "we build data-driven systems that run companies",
     images: [
       {
         url: "/og-image.png",
@@ -52,15 +52,20 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "lightweight - we build data-driven systems that run companies",
+    title: "lightweight",
     description:
-      "lightweight builds data-driven systems that help companies operate more efficiently.",
+      "we build data-driven systems that run companies",
     images: ["/og-image.png"],
     creator: "@lightweight",
   },
   robots: {
     index: true,
     follow: true,
+  },
+  icons: {
+    icon: "/logo.png",
+    shortcut: "/logo.png",
+    apple: "/logo.png",
   },
 };
 
