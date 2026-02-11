@@ -179,35 +179,35 @@ export default function Home() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 w-full h-full flex justify-center pointer-events-none select-none mt-10">
+      <div className="relative z-10 w-full h-full flex justify-center pointer-events-none select-none pt-20 sm:pt-10 px-10">
         <div className="flex flex-col items-center px-6 mt-16">
           <div>
             <Image
               src="/logo.png"
               alt="Lightweight Logo"
-              width={180}
-              height={177}
-              className="mx-auto opacity-77"
+              width={150}
+              height={150}
+              className="mx-auto opacity-77 sm:w-45 sm:h-45"
             />
           </div>
 
-          <h1 className="font-serif italic text-7xl md:text-8xl lg:text-9xl text-white/77 font-bold leading-none ">
+          <h1 className="font-serif italic text-5xl md:text-8xl lg:text-9xl text-white/77 font-bold leading-none mt-2">
             lightweight
           </h1>
 
-          <p className="font-sans text-lg sm:text-xl md:text-2xl lg:text-3xl text-white/50 font-light tracking-wide mt-16 mb-12">
+          <p className="font-sans text-lg sm:text-xl md:text-2xl lg:text-3xl text-white/50 font-light tracking-wide mt-12 sm:mt-16 text-center">
             we build data-driven systems that run companies
           </p>
 
           <a
             href="mailto:hello@lightweight.systems"
-            className="inline-flex items-center justify-center pointer-events-auto font-sans text-sm sm:text-xl mt-10 px-12 py-4 text-white/80 tracking-wide border border-white/30 rounded-3xl bg-blue-950/10 hover:bg-white/5 transition-colors duration-300"
+            className="inline-flex items-center justify-center pointer-events-auto font-sans text-sm sm:text-xl mt-16 sm:mt-24 px-12 py-4 rounded-full text-white/80 tracking-wide border border-white/30 bg-blue-950/5 hover:bg-white/5 transition-colors duration-300"
             style={{
               backdropFilter: "blur(12px)",
               WebkitBackdropFilter: "blur(12px)",
             }}
           >
-            talk with us
+            schedule a call
           </a>
         </div>
       </div>
